@@ -1,0 +1,2 @@
+host,port,protocol,service,product,version,category,confidence,detection_method,cve_lookup_status,possible_cves
+127.0.0.1,80,TCP,HTTP,nginx,1.24.0,HTTP,HIGH,HTTP_SERVER_HEADER,DISABLED,

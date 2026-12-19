@@ -1,0 +1,27 @@
+{
+    "application": "ARXPSI",
+    "report_type": "Software Inventory",
+    "generated_at_utc": "2026-12-16T08:19:32.639154+00:00",
+    "target": "127.0.0.1",
+    "total_services": 1,
+    "identified_products": 1,
+    "inventory": [
+        {
+            "host": "127.0.0.1",
+            "port": 80,
+            "protocol": "TCP",
+            "service": "HTTP",
+            "product": "nginx",
+            "version": "1.24.0",
+            "category": "HTTP",
+            "confidence": "HIGH",
+            "detection_method": "HTTP_SERVER_HEADER",
+            "evidence": "nginx/1.24.0",
+            "banner": "Server: nginx/1.24.0",
+            "possible_cves": [],
+            "cve_lookup_status": "DISABLED",
+            "cve_lookup_error": null
+        }
+    ],
+    "disclaimer": "Banner fingerprints are indicative only. They do not prove installed versions or patch status. CVE matches require vendor and patch-level verification."
+}

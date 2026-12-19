@@ -1,0 +1,18 @@
+ARXPSI - SOFTWARE INVENTORY REPORT
+============================================================
+Target: 127.0.0.1
+Total services: 1
+Identified products: 1
+Generated: 2026-12-16T08:19:32.639154+00:00
+============================================================
+
+Port: 80
+Protocol: TCP
+Service: HTTP
+Product: nginx
+Version: 1.24.0
+Confidence: HIGH
+Possible CVEs: []
+------------------------------------------------------------
+
+Note: Banner-based identification is indicative, not proof of installed software or vulnerability.

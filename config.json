@@ -1,0 +1,28 @@
+{
+    "application": {
+        "name": "ARXPSI",
+        "full_name": "A.K.S. Advanced Port Scanner",
+        "version": "1.0.0"
+    },
+    "scan": {
+        "default_protocol": "tcp",
+        "default_ports": "1-1000",
+        "timeout": 2,
+        "max_workers": 100
+    },
+    "discovery": {
+        "timeout": 1,
+        "max_workers": 50
+    },
+    "reports": {
+        "output_directory": "reports",
+        "formats": [
+            "pdf",
+            "csv",
+            "json"
+        ]
+    },
+    "security": {
+        "require_authorization_confirmation": true
+    }
+}
