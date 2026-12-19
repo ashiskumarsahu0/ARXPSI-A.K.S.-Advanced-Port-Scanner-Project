@@ -1,0 +1,106 @@
+ARXPSI-Advanced-Port-Scanner/
+│
+├── main.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── .env.example
+├── LICENSE
+│
+├── api/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── config.py
+│   ├── dependencies.py
+│   ├── schemas.py
+│   └── routes/
+│       ├── __init__.py
+│       └── auth_routes.py
+│
+├── analysis/
+│   ├── __init__.py
+│   ├── risk_analyzer.py
+│   ├── cve_mapper.py
+│   └── software_inventory.py
+│
+├── cli/
+│   ├── __init__.py
+│   └── scan_command.py
+│
+├── config/
+│   ├── __init__.py
+│   ├── config_manager.py
+│   └── config.json
+│
+├── core/
+│   ├── __init__.py
+│   ├── tcp_scanner.py
+│   ├── udp_scanner.py
+│   ├── network_discovery.py
+│   └── host_discovery.py
+│
+├── database/
+│   ├── __init__.py
+│   ├── history.py
+│   ├── neon_connection.py
+│   └── migrate_scan_history.py
+│
+├── detection/
+│   ├── __init__.py
+│   ├── service_detector.py
+│   ├── banner_grabber.py
+│   ├── software_fingerprint.py
+│   ├── software_inventory.py
+│   └── software_report.py
+│
+├── intelligence/
+│   ├── __init__.py
+│   ├── correlate_inventory.py
+│   ├── risk_prioritizer.py
+│   ├── vendor_advisories.py
+│   └── evidence_tracker.py
+│
+├── reporting/
+│   ├── __init__.py
+│   ├── report_manager.py
+│   ├── pdf_report.py
+│   ├── csv_report.py
+│   ├── json_report.py
+│   ├── software_report.py
+│   └── vulnerability_report.py
+│
+├── security/
+│   ├── __init__.py
+│   ├── auth.py
+│   ├── access_control.py
+│   ├── user_manager.py
+│   └── create_admin.py
+│
+├── dashboard/
+│   ├── __init__.py
+│   ├── app.py
+│   ├── components.py
+│   └── data_loader.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── validator.py
+│   ├── dns_resolver.py
+│   └── port_parser.py
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_scanner.py
+│   ├── test_auth.py
+│   └── test_database.py
+│
+├── docs/
+│   ├── project_documentation.pdf
+│   ├── architecture.md
+│   ├── installation.md
+│   ├── user_guide.md
+│   └── screenshots/
+│
+└── assets/
+    ├── logo/
+    └── screenshots/
